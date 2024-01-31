@@ -1,0 +1,7 @@
+Bienvenue sur la page Wiki de notre projet SAE intitulé : "Occupation des salles", réalisé pendant le 3éme semestre de BUT Informatique.
+
+Vous trouverez ici toute la documentation du projet : +
+
+- image:https://img.shields.io/badge/Documentation_Technique-V3-red.svg[link="https://github.com/Iamkylian/SAE-ALT-S3-Dev-23-24-OccupationSalles-Equipe-1/tree/main/Documentation/Documentation-Technique.adoc"] +
+- image:https://img.shields.io/badge/Documentation_Utilisateur-V3-red.svg[link="https://github.com/Iamkylian/SAE-ALT-S3-Dev-23-24-OccupationSalles-Equipe-1/tree/main/Documentation/Documentation-Utilisateur.adoc"] +
+- image:https://img.shields.io/badge/Cahier_de_recette-RoomService-red.svg[link='https://github.com/Iamkylian/SAE-ALT-S3-Dev-23-24-OccupationSalles-Equipe-1/blob/main/Documentation/CahierDeRecette.adoc'] +
